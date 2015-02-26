@@ -2,7 +2,7 @@
 
 For the time being the only generation is done on the classifier. Thus what occurs if there are instances associated to this classifier? What must be generated?
 
-+============+==============+
++------------+--------------+
 | RobotML    | Athena       |
 +============+==============+
 | Classifier | PROTOTYPE    |
