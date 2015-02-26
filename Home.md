@@ -1,3 +1,7 @@
 Welcome to the Athena-VLE wiki!
 
-![Whiteboard snapshot](https://github.com/RobotML/Athena-VLE/blob/master/Wiki/pictures/2013-01-09_18-01-13_125.jpg)
+This is where we are discussing:
+1. The generation methodology
+2. the VLE patterns and Athena patterns necessary for the generation to work
+3. the way to process instance and classifiers when generating
+4. the way to process deployment plans
