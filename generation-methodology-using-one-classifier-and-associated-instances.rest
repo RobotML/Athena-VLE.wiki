@@ -40,7 +40,8 @@ For the time being the only generation is done on the classifier. Thus what occu
 | element     |              |                                                                     |
 +-------------+--------------+---------------------------------------------------------------------+
 
-To position class member's default value, use following: 
+To position class member's default value, use following:
+
 +---------------+-----------------+
 | type of value | UML type        |
 +===============+=================+
