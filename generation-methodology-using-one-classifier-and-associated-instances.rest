@@ -22,14 +22,14 @@ For the time being the only generation is done on the classifier. Thus what occu
 | Array       | array        | boost::multi_array<<type>, <dimension>>* <name> or                  |
 |             |              | typedef <type> <name> [<dimension>]                                 |
 +-------------+--------------+---------------------------------------------------------------------+
-| datatype    | basic        | typedef <type> <name>                                               |
+| Datatype    | basic        | typedef <type> <name>                                               |
 +-------------+--------------+---------------------------------------------------------------------+
-| enumeration | basic        | typedef <enum body> <name>                                          |
+| Enumeration | basic        | typedef <enum body> <name>                                          |
 +-------------+--------------+---------------------------------------------------------------------+
-| function    | function     | boost::fonctor - External function without content.                 |
+| Function    | function     | boost::fonctor - External function without content.                 |
 | behavior    |              |                                                                     |
 +-------------+--------------+---------------------------------------------------------------------+
-| opaque      | processing   |  boost::fonctor - External function with content.                   |
+| Opaque      | processing   |  boost::fonctor - External function with content.                   |
 | behavior    |              |                                                                     |
 +-------------+--------------+---------------------------------------------------------------------+
 | FSM         | stateset     | Homemade state machine, integrated in dynamic object.               |
