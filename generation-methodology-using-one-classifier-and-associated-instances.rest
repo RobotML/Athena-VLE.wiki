@@ -35,5 +35,5 @@ For the time being the only generation is done on the classifier. Thus what occu
 +------------+--------------+---------------------------------------------------------------------+
 | Classifier owned element | parameter | class member |
 +------------+--------------+---------------------------------------------------------------------+
-+------------+--------------+
+
 There is also the configuration xml file that allows to finalise the execution. In fact, this xml file is filled thanks to the values that will be available in the different instances that can be identified through their name and associated classifier. An instance in the model MUST be complete in order to allow a complete generation. It could be necessary to complete the configuration xml file(s) if the instance ni the model is lacking some values.
