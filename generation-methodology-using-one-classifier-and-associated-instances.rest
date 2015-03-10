@@ -2,12 +2,38 @@
 
 For the time being the only generation is done on the classifier. Thus what occurs if there are instances associated to this classifier? What must be generated?
 
++------------+--------------+---------------------------------------------------------------------+
+| RobotML    | Athena       | VLE                                                                 |
++============+==============+=====================================================================+
+| Classifier | PROTOTYPE    | vle::devs::Dynamic                                                  |
++------------+--------------+---------------------------------------------------------------------+
+| Instances  | INSTANCE     | Class member                                                        |
++------------+--------------+---------------------------------------------------------------------+
+| Alias      | alias        | #define                                                             |
++------------+--------------+---------------------------------------------------------------------+
+| Union      | union        | class                                                               |
++------------+--------------+---------------------------------------------------------------------+
+| Vector     | vector       | std::vector                                                         |
++------------+--------------+---------------------------------------------------------------------+
+| Map        | map          | std::map                                                            |
++------------+--------------+---------------------------------------------------------------------+
+| Define     | define       | typedef <type> <name>                                               |
++------------+--------------+---------------------------------------------------------------------+
+| Array      | array        | boost::multi_array<<type>, <dimension>>* <name> or                  |
+|            |              | typedef <type> <name> [<dimension>]                                 |
++------------+--------------+---------------------------------------------------------------------+
+| datatype   | basic        | typedef <type> <name>                                               |
++------------+--------------+---------------------------------------------------------------------+
+| enumeration | basic        | typedef <enum body> <name>                                         |
++------------+--------------+---------------------------------------------------------------------+
+| function behavior | function     | boost::fonctor - External function without content.          |
++------------+--------------+---------------------------------------------------------------------+
+| opaque behavior | processing |  boost::fonctor - External function with content.                |
++------------+--------------+---------------------------------------------------------------------+
+| FSM | stateset ModelState | Homemade state machine, integrated in dynamic object.               |
+|     |                     | FSM existing on VLE API, but it is for all the simulation.          |
++------------+--------------+---------------------------------------------------------------------+
+| Classifier owned element | parameter | class member |
++------------+--------------+---------------------------------------------------------------------+
 +------------+--------------+
-| RobotML    | Athena       |
-+============+==============+
-| Classifier | PROTOTYPE    |
-+------------+--------------+
-| Instances  | INSTANCE     |
-+------------+--------------+
-
 There is also the configuration xml file that allows to finalise the execution. In fact, this xml file is filled thanks to the values that will be available in the different instances that can be identified through their name and associated classifier. An instance in the model MUST be complete in order to allow a complete generation. It could be necessary to complete the configuration xml file(s) if the instance ni the model is lacking some values.
