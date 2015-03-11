@@ -4,5 +4,6 @@ This is where we are discussing the development of the _Athena_ and **VLE** plug
 
 1. _Athena_ specification
 2. **VLE** specification
+  1. [[source code management and location|Source Code Management]]
   1. [[Deployment plan use in the translation scheme|Deployment plans]]
   2. [[Correspondance between **RobotML** metammodel and VLE API|generation methodology using one classifier and associated instances]]
