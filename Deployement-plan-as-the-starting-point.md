@@ -1,0 +1,4 @@
+There are many possibilities to read the model and then produce the VLE code. The first one considered by all the generators for the time being is to consider the RobotML model as a UML model and then extract the different classifiers. This is not the only way to produce the code and in that section we will consider the deployment as the concept in the RobotML model that will be used as the starting point for the generator. It asks for many questions that are addressed in the following points:
+
+1. [[Deployment plan use in the translation scheme|Deployment plans]]
+2. [[Correspondance between RobotML metamodel and VLE API|generation methodology using one classifier and associated instances]]
