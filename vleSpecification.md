@@ -6,7 +6,7 @@ The specification of the **VLE** generation is twofold. The first part is to def
 
 ## Specification of Model-to-Model transformation
 
-There is two steps to consider:
+There is a two steps approach to consider:
 
 1. **DEVS profile**: In order to apply a Model-to-Model transformation, there is a need to create a meta-model thus a profile. This means before that the ontology must be completed (see https://github.com/RobotML/RobotML). Then a specific profile will be extracted using whole or part of the properties defined in the ontology.
 2. **Transformation from a RobotML model to a DEVS model**: The modelling work is done using the RobotML DSL. Then there is a need to update this model into one other DEVS model. There are two starting points in the models for this transformation:
