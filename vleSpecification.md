@@ -9,9 +9,11 @@ The specification of the **VLE** generation is twofold. The first part is to def
 There is two steps to consider:
 
 1. **DEVS profile**: In order to apply a Model-to-Model transformation, there is a need to create a meta-model thus a profile. This means before that the ontology must be completed (see https://github.com/RobotML/RobotML). Then a specific profile will be extracted using whole or part of the properties defined in the ontology.
-2. **Transformation from a RobotML model to a DEVS model**: The modelling work is done using the RobotML DSL. Then there is a need to update this model into one other DEVS model. The candidate technology is the QVTo tool. There are two starting points for this transformation:
+2. **Transformation from a RobotML model to a DEVS model**: The modelling work is done using the RobotML DSL. Then there is a need to update this model into one other DEVS model. The candidate technology is the QVTo tool. There are two starting points in the models for this transformation:
 
   1. [[Deployement plan as the starting point for generation|Deployement plan as the starting point]]
-  2. Specific Classifier(s) as the starting point for generation: TBD
+  2. [[System definition as the starting point|System as the starting point]]: TBD
 
-## Specification of Model-to-Code generation : Considering the **DEVS** model, it must be projected onto a code to be executed when compiled onto the VLE infrastructure (see https://www.vle
+## Specification of Model-to-Code generation
+
+Considering the **DEVS** model, it must be projected onto a code to be executed when compiled onto the VLE infrastructure (see https://www.vle
